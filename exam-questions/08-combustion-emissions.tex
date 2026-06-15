@@ -13,6 +13,10 @@ Incomplete combustion: \ce{CO}, \ce{NO}, \ce{C2}, SOOT, UHC.
 
 \todo{For Claude: explain each of them}
 
+{\color{istblue}
+\paragraph{Claude answer}
+An aircraft engine burns a hydrocarbon fuel (kerosene) in air, and its exhaust contains both the unavoidable \textbf{complete-combustion products} and a set of \textbf{pollutants} from incomplete combustion, high-temperature chemistry and fuel impurities~\cite{lecture12}. Explaining each (the draft's list, completed): \textbf{\ce{CO2}} --- carbon dioxide, the end product of fully oxidising the fuel carbon; it is unavoidable for any carbon-based fuel, scales directly with fuel burn, and is a long-lived greenhouse gas. \textbf{\ce{H2O}} --- water vapour, the end product of oxidising the fuel hydrogen; at altitude it can form contrails. \textbf{\ce{NOx}} (\ce{NO} $+$ \ce{NO2}) --- \emph{not} a product of complete combustion but formed from atmospheric \ce{N2} in the high-temperature post-flame gases (thermal/Zeldovich and other mechanisms, treated below); it is favoured by high temperature, pressure and residence time, hence highest at take-off/climb. \textbf{\ce{CO}} --- carbon monoxide, an \emph{incomplete-combustion} product left when carbon is only partially oxidised (low temperature, locally rich mixture, or too short a residence time); highest at low power (idle). \textbf{UHC} --- unburned hydrocarbons, from fuel that escapes combustion (poor atomisation/mixing, quenching, low-power operation), again highest at idle. \textbf{Soot} (black carbon) --- carbonaceous nanoparticles formed by pyrolysis in fuel-\emph{rich}, high-temperature zones near the spray; highest at high power, and the precursor of contrail ice nuclei. \textbf{\ce{SOx}} --- sulphur oxides from oxidation of sulphur impurities in the fuel, forming sulphate aerosols. The \ce{C2} noted in the draft is a chemiluminescent radical (a transient flame-zone intermediate) rather than an exhaust pollutant. Of these, only \ce{CO2}, \ce{H2O} and \ce{SOx} scale simply with fuel/fuel-composition, whereas \ce{NOx}, CO, UHC and soot depend strongly on the combustor operating point~\cite{lecture12,lecture13}.
+}
 
 \subsubsection{How and why are they different from the emissions of cars and other terrestrial sources?}
 
@@ -21,6 +25,11 @@ Incomplete combustion: \ce{CO}, \ce{NO}, \ce{C2}, SOOT, UHC.
 \paragraph{Answer}
 
 Different heights have different impacts. Soot is more relevant in aviation. No catalyst or additives.
+
+{\color{istblue}
+\paragraph{Claude answer}
+The chemical species are largely the same, but aircraft emissions differ in \emph{where}, \emph{how} and \emph{under what control} they are released --- confirming and expanding the draft. \textbf{(1) Altitude of emission.} Aircraft emit a large share of their pollutants at \textbf{cruise altitude} (upper troposphere / lower stratosphere), where the climate impact of the same species is different and often stronger: \ce{NOx} there produces ozone and destroys methane far more efficiently than at ground level, and \ce{H2O} and soot form \textbf{persistent contrails and contrail cirrus} that have no ground-source analogue~\cite{lecture12,lee2021aviation}. Terrestrial sources (cars, power plants) emit at the surface, where the dominant concern is \emph{local air quality} and health. \textbf{(2) No exhaust after-treatment.} Cars use three-way catalytic converters, selective catalytic reduction, particulate filters and fuel additives to clean up CO, \ce{NOx}, soot and UHC; aircraft engines carry \textbf{no exhaust after-treatment} (prohibitive weight, volume, safety and reliability penalties), so their emissions can only be controlled through \textbf{combustor design and operating conditions} --- this is the draft's ``no catalyst or additives''. \textbf{(3) Operating regime.} Aero combustors run continuously at high pressure and high inlet temperature, on kerosene, with diffusion-type (locally near-stoichiometric/rich) primary zones, whereas car engines are intermittent, lower-pressure, and (SI) premixed; this gives aviation a distinctive emission signature with relatively high \ce{NOx} and soot. \textbf{(4) Soot/climate relevance.} Because aircraft soot acts as \textbf{ice nuclei} for contrail cirrus at altitude, it is far more climate-relevant for aviation than for terrestrial sources, and aviation's \emph{non-\ce{CO2}} effects make up roughly two-thirds of its climate forcing~\cite{lee2021aviation,lecture12}.
+}
 
 
 
@@ -35,6 +44,11 @@ Different heights have different impacts. Soot is more relevant in aviation. No 
 
 Increase the warming effect: the atmosphere reflects back the ground radiation, increasing the energy trapped in the planet. The atmosphere also absorbs more energy from the sun than before (reflects less).
 
+{\color{istblue}
+\paragraph{Claude answer}
+The climate impact of each emission is quantified by its \textbf{radiative forcing} (RF): the net change in the radiative energy flux (in $\mathrm{mW/m^2}$) added to the Earth--atmosphere system by that agent, a positive value meaning warming~\cite{lee2021aviation,lecture12}. The draft's picture --- the atmosphere trapping outgoing radiation --- is the longwave (greenhouse) part; the full set of aviation mechanisms is: \textbf{\ce{CO2}} is a long-lived, well-mixed greenhouse gas that absorbs and re-emits outgoing \textbf{longwave (infrared)} radiation, giving a cumulative positive RF. \textbf{Contrails and contrail cirrus} (from emitted \ce{H2O} condensing on soot ice nuclei in cold, humid air at altitude) trap outgoing longwave radiation and are the \emph{single largest} aviation RF term ($\sim$\,half of the total)~\cite{lee2021aviation}. \textbf{\ce{NOx}} is not itself a greenhouse gas but is chemically active: it \emph{produces} tropospheric ozone (a short-term warming) and \emph{destroys} methane (a cooling), with a small net positive RF. \textbf{Soot} absorbs incoming solar radiation directly (a small positive direct RF) and, more importantly, acts as ice nuclei that promote contrail cirrus (an indirect effect). \textbf{Sulphate aerosols} (from \ce{SOx}) and the methane-decrease term give \emph{negative} (cooling) contributions. The net effect is warming, and crucially the \textbf{non-\ce{CO2}} terms (contrails $+$ \ce{NOx} $+$ aerosols) account for about two-thirds of aviation's total climate forcing --- a consequence of emitting at altitude~\cite{lee2021aviation,lecture12}.
+}
+
 
 
 
@@ -45,6 +59,11 @@ Increase the warming effect: the atmosphere reflects back the ground radiation, 
 \paragraph{Answer}
 
 Complete combustion products, soot, and NO increase with throttle. CO and UHC are higher for smaller throttle.
+
+{\color{istblue}
+\paragraph{Claude answer}
+A conventional (single-annular, diffusion-type) aero combustor shows a characteristic \textbf{split of the emissions across the power setting}, which the draft captures correctly; the physics is as follows~\cite{lecture12,lecture13}. The relevant operating points are those of the \textbf{Landing--Take-Off (LTO) cycle}: take-off ($\sim$100\% thrust), climb ($\sim$85\%), approach ($\sim$30\%) and idle/taxi ($\sim$7\%). \textbf{At high power} (take-off/climb) the pressure, inlet temperature and flame temperature are highest and the fuel flow is largest, so the complete-combustion products (\ce{CO2}, \ce{H2O}) scale with fuel burn, \textbf{\ce{NOx}} is high because thermal-\ce{NOx} formation is exponentially temperature-sensitive ($\propto \exp(-E_a/RT)$) and also rises with pressure, and \textbf{soot} is high because the rich, hot primary zone near the spray pyrolyses fuel efficiently. \textbf{At low power} (idle/taxi) the pressure and temperature are low, mixing and atomisation are poor and the mixture is overall leaner, so combustion efficiency drops and \textbf{CO and UHC} are high (carbon and fuel are only partially oxidised because the temperature is too low and the chemistry does not reach completion within the residence time), while \ce{NOx} and soot are low. There is therefore an intrinsic \textbf{trade-off}: \ce{NOx} and soot peak at high power, CO and UHC peak at low power~\cite{lecture12}. Because its primary zone burns close to stoichiometric (diffusion-type), the conventional combustor is inherently a relatively \textbf{high-\ce{NOx}, high-soot} design --- the motivation for the RQL and lean technologies discussed in the practical-systems section~\cite{lecture13}.
+}
 
 
 
@@ -75,11 +94,29 @@ Hydrocarbon reaction.
 
 \paragraph{N2O mechanism}
 
+{\color{istblue}
+\paragraph{Claude answer}
+\ce{NOx} ($=\ce{NO}+\ce{NO2}$) formation is a \textbf{non-equilibrium, kinetically controlled} process, so the relevant question is always \emph{which reaction pathway} converts nitrogen to \ce{NO} and \emph{how fast}. There are six recognised mechanisms (Fig.~\ref{fig:nox-formation-mechanisms})~\cite{lecture13,warnatz2006combustion}. \textbf{(1) Thermal / Zeldovich \ce{NOx}}: oxidation of atmospheric \ce{N2} in the hot post-flame gas via the (extended) Zeldovich chain
+\begin{equation*}
+\ce{O + N2 -> NO + N}, \qquad \ce{N + O2 -> NO + O}, \qquad \ce{N + OH -> NO + H}.
+\end{equation*}
+The first step is \textbf{rate-limiting} with a very high activation energy ($\approx 318$\,kJ/mol), so thermal \ce{NO} is steeply temperature-sensitive and only significant above $\sim$1800\,K and at long residence times; the second reaction dominates under \emph{lean} conditions and the third under \emph{rich} conditions~\cite{lecture13}. \textbf{(2) Prompt / Fenimore \ce{NOx}}: in hydrocarbon flames, \ce{NO} appears ``promptly'' in the flame front (low residence time) because hydrocarbon radicals attack \ce{N2}, $\ce{CH + N2 -> HCN + N}$ (lower $E_a\approx75$\,kJ/mol); the HCN is then oxidised through CN/NCO to \ce{NO}. It is significant in the equivalence-ratio range $\phi\approx0.6$--$1.6$ (peaking slightly rich, where CH radicals are abundant) and at lower temperatures than thermal \ce{NO}~\cite{lecture13,fenimore1971prompt}. \textbf{(3) \ce{N2O} mechanism}: $\ce{O + N2 + M -> N2O + M}$ followed by $\ce{N2O + O -> NO + NO}$ ($E_a\approx97$\,kJ/mol); it dominates at \textbf{low temperature, high pressure and lean} conditions --- exactly the regime of modern lean-premixed gas turbines. \textbf{(4) \ce{NO2} mechanism}: \ce{NO} formed in hot zones is converted to \ce{NO2} (e.g.\ $\ce{NO + HO2 -> NO2 + OH}$) when it mixes with cooler gas, and can reconvert; relevant where hot and cold streams mix. \textbf{(5) NNH mechanism}: $\ce{N2 + H -> NNH}$ then $\ce{NNH + O -> NO + NH}$; important in \textbf{hydrogen and H$_2$-rich} combustion (high H-atom concentrations). \textbf{(6) Fuel-bound nitrogen}: nitrogen chemically bound in the fuel (coal, some heavy/bio liquids) is released as HCN/\ce{NH3} and oxidised to \ce{NO}; negligible for clean kerosene or natural gas but dominant for N-containing fuels~\cite{warnatz2006combustion}. The governing parameters are, in order, \textbf{temperature} (dominant, through the exponential rate), then \textbf{equivalence ratio}, \textbf{pressure}, \textbf{residence time} and \textbf{fuel type}~\cite{lecture13}.
+}
+
 \subsubsection{What is the Zel'dovich mechanism for thermal \ce{NOx} formation? Discuss the importance of temperature fluctuations in thermal \ce{NOx} formation.}
 
 {\color{gray}\footnotesize [Claude context: check Lecture 13 (NOx formation mechanisms); Maas notes Ch.8.1 / Warnatz Ch.17.1 (Thermal/Zeldovich NO)]}
 
 \paragraph{Answer} Answered in the previous question.
+
+{\color{istblue}
+\paragraph{Claude answer}
+The \textbf{Zeldovich mechanism} itself --- the extended chain $\ce{O + N2 -> NO + N}$ (rate-limiting, $E_a\approx318$\,kJ/mol), $\ce{N + O2 -> NO + O}$ and $\ce{N + OH -> NO + H}$ --- is given under the previous (NO$_x$-formation-mechanisms) question (Fig.~\ref{fig:nox-formation-mechanisms}), so it is only summarised here; this question additionally asks about \textbf{temperature fluctuations}, which the previous answer does not cover, so that is the focus~\cite{lecture13,warnatz2006combustion}. The rate of the rate-limiting step is Arrhenius, $k_1 = A\exp(-E_a/RT)$, and because $E_a$ is so large the thermal-\ce{NO} formation rate is \textbf{exponentially, extremely non-linearly} sensitive to temperature. In a turbulent flame the temperature is not constant but fluctuates, $T = \bar T + T'$. The consequence is that the \textbf{mean formation rate is not the rate evaluated at the mean temperature}:
+\begin{equation*}
+\left\langle \exp\!\left(-\frac{E_a}{RT}\right)\right\rangle \;\neq\; \exp\!\left(-\frac{E_a}{R\,\bar T}\right),
+\end{equation*}
+and because of the convexity of the exponential the average is \textbf{dominated by the hottest excursions}: a flame with temperature fluctuations produces substantially \emph{more} \ce{NO} than one calculated at its mean temperature~\cite{lecture13,warnatz2006combustion}. This is precisely the turbulence--chemistry-interaction closure problem discussed for the mean reaction rate in the modelling section --- predicting thermal \ce{NOx} requires the temperature \emph{probability distribution} (e.g.\ a presumed-PDF or transported-PDF treatment), not just $\bar T$~\cite{veynante2002turbulent}. The practical implications are central to low-\ce{NOx} design: \textbf{local hot spots, poor pattern factor and incomplete mixing} disproportionately raise \ce{NOx}, so keeping the temperature \emph{low and as uniform as possible} (lean-premixed combustion, good mixing, avoiding near-stoichiometric peaks) is the most effective way to suppress thermal \ce{NO}, and short residence time at high temperature further limits it~\cite{lecture13,glassman2014combustion}.
+}
 
 
 
