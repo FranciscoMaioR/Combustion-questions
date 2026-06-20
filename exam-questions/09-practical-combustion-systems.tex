@@ -10,7 +10,14 @@ Burner geometry, RQL, dual-chamber, lean burner.
 
 {\color{istblue}
 \paragraph{Claude answer}
-Because thermal \ce{NOx} is exponentially sensitive to temperature, essentially all reduction strategies aim to \textbf{lower and homogenise the peak flame temperature} and/or limit the residence time at high temperature; they fall into three families~\cite{lecture13,lefebvre2010gasturbine}. \textbf{(1) Temperature control through combustion mode} (the family relevant to aircraft, since they carry no after-treatment): \emph{premixed} and \emph{partially-premixed lean} combustion (LPP, LDI, TAPS) burn a uniform lean mixture at low temperature; \emph{rich--lean} staging (RQL) avoids the near-stoichiometric peak; \emph{combustor/fuel staging} (double-annular) lets each stage sit at a favourable equivalence ratio --- this is the draft's ``burner geometry, RQL, lean burner''. \textbf{(2) Addition of diluents} (mainly ground-based gas turbines): \emph{water or steam injection} into the flame absorbs heat and lowers the peak temperature, and \emph{flue-gas recirculation} (internal or external) dilutes the reactants with inert combustion products, again reducing temperature. \textbf{(3) Post-combustion exhaust treatment}: \emph{selective catalytic reduction} (SCR), in which \ce{NOx} is reduced to \ce{N2} over a catalyst using injected ammonia or urea (AdBlue), and catalytic converters --- used for ground-level gas turbines and engines but \emph{not} on aircraft, for weight/safety reasons~\cite{lecture13}. The underlying lever in (1) and (2) is the same: keep the temperature low and uniform and the residence time short, since that is what the Zeldovich rate responds to~\cite{lefebvre2010gasturbine,warnatz2006combustion}.
+Because thermal \ce{NOx} is exponentially sensitive to temperature, essentially all reduction strategies aim to \textbf{lower and homogenise the peak flame temperature} and/or limit the residence time at high temperature; they fall into three families~\cite{lecture13,lefebvre2010gasturbine}. 
+
+\textbf{(1) Temperature control through combustion mode} (the family relevant to aircraft, since they carry no after-treatment): \emph{premixed} and \emph{partially-premixed lean} combustion (LPP, LDI, TAPS) burn a uniform lean mixture at low temperature; \emph{rich--lean} staging (RQL) avoids the near-stoichiometric peak; \emph{combustor/fuel staging} (double-annular) lets each stage sit at a favourable equivalence ratio --- this is the draft's ``burner geometry, RQL, lean burner''. 
+
+\textbf{(2) Addition of diluents} (mainly ground-based gas turbines): \emph{water or steam injection} into the flame absorbs heat and lowers the peak temperature, and \emph{flue-gas recirculation} (internal or external) dilutes the reactants with inert combustion products, again reducing temperature.
+\textbf{(3) Post-combustion exhaust treatment}: \emph{selective catalytic reduction} (SCR), in which \ce{NOx} is reduced to \ce{N2} over a catalyst using injected ammonia or urea (AdBlue), and catalytic converters --- used for ground-level gas turbines and engines but \emph{not} on aircraft, for weight/safety reasons~\cite{lecture13}. 
+
+The underlying lever in (1) and (2) is the same: keep the temperature low and uniform and the residence time short, since that is what the Zeldovich rate responds to~\cite{lefebvre2010gasturbine,warnatz2006combustion}.
 }
 
 
@@ -41,7 +48,26 @@ In phases:
 
 {\color{istblue}
 \paragraph{Claude answer}
-\textbf{What soot is.} Soot (black carbon) is \textbf{carbonaceous nanoparticles} formed during the incomplete combustion or pyrolysis of carbon-containing fuels in fuel-\emph{rich}, high-temperature regions; the primary particles are $\sim$10--50\,nm and consist mostly of carbon with a few percent hydrogen, and they collide to build chemically-bonded \emph{aggregates} and physically (van der Waals)-bonded \emph{agglomerates} of effective diameter $\sim$20--500\,nm~\cite{lecture12,warnatz2006combustion}. \textbf{Formation mechanism}, in the sequence the draft lists (refined below)~\cite{lecture12,appel2000haca}: \textbf{(1) Precursor formation} --- fuel pyrolysis produces \textbf{acetylene} (\ce{C2H2}, the key building-block species) and, via the \textbf{HACA} (Hydrogen-Abstraction--Carbon-Addition) mechanism, growing polycyclic aromatic hydrocarbons (PAHs). \textbf{(2) Soot inception (nucleation)} --- PAH molecules and PAH radicals coalesce/react into the first incipient solid particles; this \emph{creates} particles, so both mass $M$ and number $N$ increase ($M\!\uparrow, N\!\uparrow$). \textbf{(3) Surface growth} --- gas-phase species (mainly \ce{C2H2} via HACA) add carbon onto existing particle surfaces, increasing mass while leaving the number unchanged ($M\!\uparrow, N\!-$). \textbf{(4) Aggregation} --- particles collide and form chemically (covalently) bonded clusters; the number falls while total mass is conserved ($N\!\downarrow, M\!-$). \textbf{(5) Agglomeration} --- particles stick by weaker physical (van der Waals) bonds into larger fractal structures, again $N\!\downarrow, M\!-$. \textbf{(6) Oxidation} --- in lean/hot regions \ce{O2} and OH attack the particles, converting carbon to CO/\ce{CO2} and reducing the soot mass ($M\!\downarrow$); fragmentation can additionally raise $N$~\cite{lecture12}. (Answering the noted one-minute-paper point: inception raises both $M$ and $N$; surface growth raises $M$ only; aggregation/agglomeration lower $N$ at constant $M$; oxidation lowers $M$.) The net soot emitted is the \textbf{balance of formation and oxidation}, which is why combustion conditions (temperature, equivalence ratio, pressure, residence time, fuel type) control it; in a conventional combustor soot forms in the rich primary zone and is mostly --- but not fully --- burned out downstream~\cite{lecture12,warnatz2006combustion}.
+\textbf{What soot is.} Soot (black carbon) is \textbf{carbonaceous nanoparticles} formed during the incomplete combustion or pyrolysis of carbon-containing fuels in fuel-\emph{rich}, high-temperature regions; the primary particles are $\sim$10--50\,nm and consist mostly of carbon with a few percent hydrogen, and they collide to build chemically-bonded \emph{aggregates} and physically (van der Waals)-bonded \emph{agglomerates} of effective diameter $\sim$20--500\,nm~\cite{lecture12,warnatz2006combustion}. 
+
+\textbf{Formation mechanism}, in the sequence the draft lists (refined below)~\cite{lecture12,appel2000haca}: 
+
+\textbf{(1) Precursor formation} --- fuel pyrolysis produces \textbf{acetylene} (\ce{C2H2}, the key building-block species) and, via the \textbf{HACA} (Hydrogen-Abstraction--Carbon-Addition) mechanism, growing polycyclic aromatic hydrocarbons (PAHs). 
+
+\textbf{(2) Soot inception (nucleation)} --- PAH molecules and PAH radicals coalesce/react into the first incipient solid particles; this \emph{creates} particles, so both mass $M$ and number $N$ increase ($M\!\uparrow, N\!\uparrow$). 
+
+\textbf{(3) Surface growth} --- gas-phase species (mainly \ce{C2H2} via HACA) add carbon onto existing particle surfaces, increasing mass while leaving the number unchanged ($M\!\uparrow, N\!-$). 
+
+\textbf{(4) Aggregation} --- particles collide and form chemically (covalently) bonded clusters; the number falls while total mass is conserved ($N\!\downarrow, M\!-$). 
+
+\textbf{(5) Agglomeration} --- particles stick by weaker physical (van der Waals) bonds into larger fractal structures, again $N\!\downarrow, M\!-$. 
+
+\textbf{(6) Oxidation} --- in lean/hot regions \ce{O2} and OH attack the particles, converting carbon to CO/\ce{CO2} and reducing the soot mass ($M\!\downarrow$); fragmentation can additionally raise $N$~\cite{lecture12}. 
+
+(Answering the noted one-minute-paper point: inception raises both $M$ and $N$; surface growth raises $M$ only; aggregation/agglomeration lower $N$ at constant $M$; oxidation lowers $M$.) 
+
+
+The net soot emitted is the \textbf{balance of formation and oxidation}, which is why combustion conditions (temperature, equivalence ratio, pressure, residence time, fuel type) control it; in a conventional combustor soot forms in the rich primary zone and is mostly --- but not fully --- burned out downstream~\cite{lecture12,warnatz2006combustion}.
 }
 
 
@@ -56,7 +82,11 @@ Previous answer.
 
 {\color{istblue}
 \paragraph{Claude answer}
-These two stages are part of the full soot sequence covered in the previous (soot-mechanism) question; here the focus is on distinguishing them precisely~\cite{lecture12}. \textbf{Surface growth} is the \emph{heterogeneous} addition of gas-phase carbon to the surface of \emph{existing} soot particles --- predominantly acetylene reacting through the \textbf{HACA} mechanism, $\ce{C_{soot}-H + H -> C_{soot}\cdot + H2}$ then $\ce{C_{soot}\cdot + C2H2 -> C_{soot}-H + H}$, each cycle adding two carbon atoms (PAH condensation also contributes)~\cite{appel2000haca,lecture12}. It therefore \textbf{increases the particle mass and size but not the number} ($M\!\uparrow, N\!-$), and it dominates at short residence times when the particles are still small. \textbf{Agglomeration} (and its precursor \textbf{aggregation}) is instead a \emph{coagulation} process in which particles \emph{collide and stick together}: in \textbf{aggregation} the colliding primary particles form \emph{chemically (covalently) bonded}, partially-fused clusters, whereas in \textbf{agglomeration} they are held by weaker \emph{physical (van der Waals)} bonds~\cite{lecture12}. Both \textbf{reduce the particle number while conserving the total mass} ($N\!\downarrow, M\!-$) and build up the open, fractal-like aggregates/agglomerates (effective diameter $\sim$20--500\,nm) that constitute emitted soot. In short: \emph{surface growth changes mass at fixed number, agglomeration changes number at fixed mass}, and together they set the final particle size distribution measured as the soot mass or number concentration~\cite{lecture12,warnatz2006combustion}.
+These two stages are part of the full soot sequence covered in the previous (soot-mechanism) question; here the focus is on distinguishing them precisely~\cite{lecture12}. 
+
+\textbf{Surface growth} is the \emph{heterogeneous} addition of gas-phase carbon to the surface of \emph{existing} soot particles --- predominantly acetylene reacting through the \textbf{HACA} mechanism, $\ce{C_{soot}-H + H -> C_{soot}\cdot + H2}$ then $\ce{C_{soot}\cdot + C2H2 -> C_{soot}-H + H}$, each cycle adding two carbon atoms (PAH condensation also contributes)~\cite{appel2000haca,lecture12}. It therefore \textbf{increases the particle mass and size but not the number} ($M\!\uparrow, N\!-$), and it dominates at short residence times when the particles are still small. 
+
+\textbf{Agglomeration} (and its precursor \textbf{aggregation}) is instead a \emph{coagulation} process in which particles \emph{collide and stick together}: in \textbf{aggregation} the colliding primary particles form \emph{chemically (covalently) bonded}, partially-fused clusters, whereas in \textbf{agglomeration} they are held by weaker \emph{physical (van der Waals)} bonds~\cite{lecture12}. Both \textbf{reduce the particle number while conserving the total mass} ($N\!\downarrow, M\!-$) and build up the open, fractal-like aggregates/agglomerates (effective diameter $\sim$20--500\,nm) that constitute emitted soot. In short: \emph{surface growth changes mass at fixed number, agglomeration changes number at fixed mass}, and together they set the final particle size distribution measured as the soot mass or number concentration~\cite{lecture12,warnatz2006combustion}.
 }
 
 {\color{istblue}
@@ -75,14 +105,58 @@ The tutorial flagged two \textbf{common misconceptions} to avoid when describing
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.5\linewidth]{09-practical-combustion-systems/desing.png}
+    \includegraphics[width=0.5\linewidth]{exam-questions/09-practical-combustion-systems/desing.png}
     \caption{Important parameters in aero engine combustor design: configuration, air diffusion, fuel injection, fuel evaporation and mixing, flame stabilization, residence time, part-load operation, emission philosophy, air mixing and pattern factor, thermoacoustics, combustor cooling, and manufacturing.}
     \label{fig:combustor-design-parameters}
 \end{figure}
 
 {\color{istblue}
 \paragraph{Claude answer}
-The aero-engine combustor must satisfy many, often \textbf{competing}, requirements within a very small volume, and the design parameters of Fig.~\ref{fig:combustor-design-parameters} are the levers used to meet them~\cite{lecture13,lefebvre2010gasturbine}. The principal \textbf{criteria/constraints} are: \textbf{high combustion efficiency} (essentially 100\% at cruise, to minimise CO/UHC and fuel burn); \textbf{low total-pressure loss} (penalises cycle efficiency, kept to $\approx$4\% at cruise, $\lesssim$7\% at take-off); a \textbf{wide stability/operating envelope} --- stable burning with no blow-off or flashback from idle to take-off, plus \textbf{altitude relight} capability; \textbf{low emissions} (\ce{NOx}, CO, UHC, soot), which pushes towards low and uniform temperature and short residence ($\sim$5\,ms for low \ce{NOx}); \textbf{small size, weight and high heat-release intensity} (up to $\sim$150\,MW/(atm$\cdot$m$^3$)); a good \textbf{exit temperature distribution (pattern factor)} to protect the turbine nozzle guide vanes from hot streaks; and \textbf{durability/cooling} of the liner against the very high gas temperatures. The corresponding \textbf{design parameters} are: the \textbf{configuration} (can / can-annular / annular, straight- or reverse-flow); \textbf{air diffusion} (dump or faired diffuser to decelerate compressor-exit air with minimum loss); \textbf{fuel injection and atomisation} (pressure-swirl, air-blast) and \textbf{fuel evaporation \& mixing}; \textbf{flame stabilisation} by swirl-induced recirculation; \textbf{residence time} (set to allow ignition, evaporation and CO/soot burnout while limiting \ce{NOx}); \textbf{part-load operation} via fuel/combustor \textbf{staging}; the \textbf{emission philosophy} (conventional, RQL, lean-premixed, LDI, $\dots$); \textbf{air mixing and pattern factor}; \textbf{thermoacoustics} (avoiding combustion-instability coupling); and \textbf{combustor cooling} (film, effusion, impingement cooling and thermal-barrier coatings)~\cite{lecture13,lefebvre2010gasturbine}. The central design tension is that \textbf{low \ce{NOx}} wants low, uniform temperature, lean mixtures and short residence, while \textbf{stability, efficiency and relight} want enough temperature and residence, and the cooling air competes with the air available for combustion --- so combustor design is fundamentally a \textbf{compromise}~\cite{lecture13}.
+The aero-engine combustor must satisfy many, often \textbf{competing}, requirements within a very small volume, and the design parameters of Fig.~\ref{fig:combustor-design-parameters} are the levers used to meet them~\cite{lecture13,lefebvre2010gasturbine}. The principal \textbf{criteria/constraints} are: 
+
+\textbf{high combustion efficiency} (essentially 100\% at cruise, to minimise CO/UHC and fuel burn); 
+
+\textbf{low total-pressure loss} (penalises cycle efficiency, kept to $\approx$4\% at cruise, $\lesssim$7\% at take-off); 
+
+a \textbf{wide stability/operating envelope} --- stable burning with no blow-off or flashback from idle to take-off, plus 
+
+\textbf{altitude relight} capability; 
+
+\textbf{low emissions} (\ce{NOx}, CO, UHC, soot), which pushes towards low and uniform temperature and short residence ($\sim$5\,ms for low \ce{NOx}); 
+
+\textbf{small size, weight and high heat-release intensity} (up to $\sim$150\,MW/(atm$\cdot$m$^3$)); a good 
+
+\textbf{exit temperature distribution (pattern factor)} to protect the turbine nozzle guide vanes from hot streaks; and 
+
+\textbf{durability/cooling} of the liner against the very high gas temperatures. 
+
+The corresponding \textbf{design parameters} are: the 
+
+\textbf{configuration} (can / can-annular / annular, straight- or reverse-flow); 
+
+\textbf{air diffusion} (dump or faired diffuser to decelerate compressor-exit air with minimum loss); 
+
+\textbf{fuel injection and atomisation} (pressure-swirl, air-blast) and 
+
+\textbf{fuel evaporation \& mixing}; 
+
+\textbf{flame stabilisation} by swirl-induced recirculation; 
+
+\textbf{residence time} (set to allow ignition, evaporation and CO/soot burnout while limiting \ce{NOx}); 
+
+\textbf{part-load operation} via fuel/combustor 
+
+\textbf{staging}; the 
+
+\textbf{emission philosophy} (conventional, RQL, lean-premixed, LDI, $\dots$); 
+
+\textbf{air mixing and pattern factor}; 
+
+\textbf{thermoacoustics} (avoiding combustion-instability coupling); and 
+
+\textbf{combustor cooling} (film, effusion, impingement cooling and thermal-barrier coatings)~\cite{lecture13,lefebvre2010gasturbine}. 
+
+The central design tension is that \textbf{low \ce{NOx}} wants low, uniform temperature, lean mixtures and short residence, while \textbf{stability, efficiency and relight} want enough temperature and residence, and the cooling air competes with the air available for combustion --- so combustor design is fundamentally a \textbf{compromise}~\cite{lecture13}.
 }
 
 
@@ -104,7 +178,17 @@ The aero-engine combustor must satisfy many, often \textbf{competing}, requireme
 
 {\color{istblue}
 \paragraph{Claude answer}
-The four combustor concepts differ in \emph{how the equivalence ratio is controlled in the primary zone}, which sets the emissions and stability trade-off; the draft's descriptions are correct and are completed below~\cite{lecture13,lefebvre2010gasturbine}. \textbf{Conventional (Single Annular Combustor, SAC):} fuel is sprayed into a single annular liner and burns in a primary zone held near \emph{stoichiometric} (diffusion-type) for robust stability and reliable relight; secondary and dilution air enter downstream through liner holes (also providing wall cooling) to complete burnout and tailor the exit temperature. It is simple, stable and has a wide envelope, but the hot near-stoichiometric primary zone gives \textbf{high \ce{NOx} and soot}. \textbf{RQL (Rich-Quench-Lean):} the primary zone runs fuel-\emph{rich} ($\phi>1$), which keeps the temperature \emph{below} the stoichiometric peak and starves the thermal-\ce{NOx} reactions of oxygen (at the cost of forming soot and CO); a row of air jets then \textbf{quenches} the mixture \emph{rapidly} through stoichiometric --- minimising the residence time at peak temperature, where \ce{NOx} would form --- into a \emph{lean} zone, where the remaining CO and soot oxidise at moderate temperature. It thus \textbf{avoids the high-\ce{NOx} stoichiometric region} by passing through it quickly, the key being a fast, well-mixed quench. \textbf{Staged combustor (e.g.\ Double Annular Combustor / axially staged):} two separately-fuelled stages (a \emph{pilot} for stability at low power and a \emph{main} optimised for low emissions at high power, arranged radially or axially) let each stage operate at its own favourable equivalence ratio, improving low-power stability and reducing high-power \ce{NOx} while enhancing mixing --- the draft's ``enhances mixing and stability''. \textbf{Lean combustor (LPP / LDI / TAPS):} the whole primary zone is kept \emph{lean} so the flame temperature --- and hence thermal \ce{NOx} --- stays low. \textbf{Advantage of lean-premixed-prevaporised (LPP)} (the todo): by \emph{vaporising} the liquid fuel and \emph{premixing} it thoroughly with excess air \emph{before} combustion, LPP burns a \textbf{uniform, lean mixture at low and spatially uniform temperature}, eliminating the rich and stoichiometric pockets and hot streaks that drive \ce{NOx} and soot in diffusion-type combustors --- giving the \textbf{lowest \ce{NOx} and soot} of all the concepts~\cite{lecture13,lefebvre2010gasturbine}. The penalty is that the premixed fuel--air upstream of the flame makes LPP \textbf{prone to flashback, autoignition and thermoacoustic instability}, with a narrow stable operating window; \textbf{Lean Direct Injection (LDI)} mitigates this by injecting fuel directly into the lean primary zone (no premixing duct, so no flashback/autoignition path) while still burning lean, and \textbf{TAPS} combines lean premixing with swirl-stabilised staging~\cite{lecture13}.
+The four combustor concepts differ in \emph{how the equivalence ratio is controlled in the primary zone}, which sets the emissions and stability trade-off; the draft's descriptions are correct and are completed below~\cite{lecture13,lefebvre2010gasturbine}. 
+
+\textbf{Conventional (Single Annular Combustor, SAC):} fuel is sprayed into a single annular liner and burns in a primary zone held near \emph{stoichiometric} (diffusion-type) for robust stability and reliable relight; secondary and dilution air enter downstream through liner holes (also providing wall cooling) to complete burnout and tailor the exit temperature. It is simple, stable and has a wide envelope, but the hot near-stoichiometric primary zone gives \textbf{high \ce{NOx} and soot}. 
+
+\textbf{RQL (Rich-Quench-Lean):} the primary zone runs fuel-\emph{rich} ($\phi>1$), which keeps the temperature \emph{below} the stoichiometric peak and starves the thermal-\ce{NOx} reactions of oxygen (at the cost of forming soot and CO); a row of air jets then \textbf{quenches} the mixture \emph{rapidly} through stoichiometric --- minimising the residence time at peak temperature, where \ce{NOx} would form --- into a \emph{lean} zone, where the remaining CO and soot oxidise at moderate temperature. It thus \textbf{avoids the high-\ce{NOx} stoichiometric region} by passing through it quickly, the key being a fast, well-mixed quench. 
+
+\textbf{Staged combustor (e.g.\ Double Annular Combustor / axially staged):} two separately-fuelled stages (a \emph{pilot} for stability at low power and a \emph{main} optimised for low emissions at high power, arranged radially or axially) let each stage operate at its own favourable equivalence ratio, improving low-power stability and reducing high-power \ce{NOx} while enhancing mixing --- the draft's ``enhances mixing and stability''. 
+
+\textbf{Lean combustor (LPP / LDI / TAPS):} the whole primary zone is kept \emph{lean} so the flame temperature --- and hence thermal \ce{NOx} --- stays low. \textbf{Advantage of lean-premixed-prevaporised (LPP)} (the todo): by \emph{vaporising} the liquid fuel and \emph{premixing} it thoroughly with excess air \emph{before} combustion, LPP burns a \textbf{uniform, lean mixture at low and spatially uniform temperature}, eliminating the rich and stoichiometric pockets and hot streaks that drive \ce{NOx} and soot in diffusion-type combustors --- giving the \textbf{lowest \ce{NOx} and soot} of all the concepts~\cite{lecture13,lefebvre2010gasturbine}. The penalty is that the premixed fuel--air upstream of the flame makes LPP \textbf{prone to flashback, autoignition and thermoacoustic instability}, with a narrow stable operating window; 
+
+\textbf{Lean Direct Injection (LDI)} mitigates this by injecting fuel directly into the lean primary zone (no premixing duct, so no flashback/autoignition path) while still burning lean, and \textbf{TAPS} combines lean premixing with swirl-stabilised staging~\cite{lecture13}.
 }
 
 
