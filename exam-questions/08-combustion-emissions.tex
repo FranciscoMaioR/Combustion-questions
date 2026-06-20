@@ -69,6 +69,7 @@ A conventional (single-annular, diffusion-type) aero combustor shows a character
 
 
 \subsubsection{What are the different \ce{NOx} formation mechanisms?}
+\label{Q:noxmech}
 
 {\color{gray}\footnotesize [Claude context: check Lecture 13 (NOx formation mechanisms and parameters); Maas notes Ch.8.1 / Warnatz Ch.17.1, 17.2 (Thermal/Prompt NO)]}
 
@@ -101,6 +102,11 @@ Hydrocarbon reaction.
 \ce{O + N2 -> NO + N}, \qquad \ce{N + O2 -> NO + O}, \qquad \ce{N + OH -> NO + H}.
 \end{equation*}
 The first step is \textbf{rate-limiting} with a very high activation energy ($\approx 318$\,kJ/mol), so thermal \ce{NO} is steeply temperature-sensitive and only significant above $\sim$1800\,K and at long residence times; the second reaction dominates under \emph{lean} conditions and the third under \emph{rich} conditions~\cite{lecture13}. \textbf{(2) Prompt / Fenimore \ce{NOx}}: in hydrocarbon flames, \ce{NO} appears ``promptly'' in the flame front (low residence time) because hydrocarbon radicals attack \ce{N2}, $\ce{CH + N2 -> HCN + N}$ (lower $E_a\approx75$\,kJ/mol); the HCN is then oxidised through CN/NCO to \ce{NO}. It is significant in the equivalence-ratio range $\phi\approx0.6$--$1.6$ (peaking slightly rich, where CH radicals are abundant) and at lower temperatures than thermal \ce{NO}~\cite{lecture13,fenimore1971prompt}. \textbf{(3) \ce{N2O} mechanism}: $\ce{O + N2 + M -> N2O + M}$ followed by $\ce{N2O + O -> NO + NO}$ ($E_a\approx97$\,kJ/mol); it dominates at \textbf{low temperature, high pressure and lean} conditions --- exactly the regime of modern lean-premixed gas turbines. \textbf{(4) \ce{NO2} mechanism}: \ce{NO} formed in hot zones is converted to \ce{NO2} (e.g.\ $\ce{NO + HO2 -> NO2 + OH}$) when it mixes with cooler gas, and can reconvert; relevant where hot and cold streams mix. \textbf{(5) NNH mechanism}: $\ce{N2 + H -> NNH}$ then $\ce{NNH + O -> NO + NH}$; important in \textbf{hydrogen and H$_2$-rich} combustion (high H-atom concentrations). \textbf{(6) Fuel-bound nitrogen}: nitrogen chemically bound in the fuel (coal, some heavy/bio liquids) is released as HCN/\ce{NH3} and oxidised to \ce{NO}; negligible for clean kerosene or natural gas but dominant for N-containing fuels~\cite{warnatz2006combustion}. The governing parameters are, in order, \textbf{temperature} (dominant, through the exponential rate), then \textbf{equivalence ratio}, \textbf{pressure}, \textbf{residence time} and \textbf{fuel type}~\cite{lecture13}.
+}
+
+{\color{istblue}
+\paragraph{Tutorial notes}
+The tutorial highlighted a \textbf{competing-effects} subtlety for lean hydrogen. The naive expectation --- since thermal/Zeldovich \ce{NO} scales steeply with temperature, going leaner (lower $T$) should keep reducing \ce{NOx} all the way to the lean limit --- is \emph{not} what is observed: \ce{NOx} tends to \textbf{level off} rather than keep falling. As $T$ drops the \textbf{thermal pathway becomes negligible}, but the \textbf{\ce{N2O} and NNH routes} (which dominate for hydrogen, since \ce{H2} lacks the hydrocarbon-based prompt route via CH/HCN) become \emph{relatively} more important and keep contributing \ce{NO} at low temperature. This point, together with the related ``does \ce{H2} actually make more \ce{NOx}?'' comparison and the role of thermo-diffusive instabilities, is developed in the lecture-notes file (Sec.~\ref{Q:noxcompeting})~\cite{lecture13,lecture14,oppong2022hydrogen}.
 }
 
 \subsubsection{What is the Zel'dovich mechanism for thermal \ce{NOx} formation? Discuss the importance of temperature fluctuations in thermal \ce{NOx} formation.}
